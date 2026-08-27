@@ -1,0 +1,184 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Supply Company — Plataforma B2B</title><style>
+:root{--g:#35e58b;--bg:#070a09;--p:#101614;--p2:#0b100e;--line:#203028;--txt:#f4f8f5;--muted:#9aa8a1}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,Arial}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}header{position:sticky;top:0;z-index:20;background:#070a09ed;backdrop-filter:blur(14px);border-bottom:1px solid #14201a}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;font-size:19px}.brand b,.tag{color:var(--g)}nav{display:flex;gap:22px;font-size:14px;color:#cbd4cf}nav a:hover{color:var(--g)}.btn{border:0;border-radius:10px;padding:12px 16px;font-weight:800;cursor:pointer}.green{background:var(--g);color:#06100a}.dark{background:#0e1411;color:#fff;border:1px solid var(--line)}.hero{padding:90px 0 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}h1{font-size:clamp(43px,6vw,70px);line-height:1;letter-spacing:-3px;margin:12px 0}h1 span{color:var(--g)}h2{font-size:38px;line-height:1.1}p{color:var(--muted)}.tag{font-size:12px;text-transform:uppercase;letter-spacing:2px;font-weight:900}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.visual{height:390px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(circle,#123622,transparent 38%),#0b100e;position:relative;overflow:hidden}.visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#35e58b0b 1px,transparent 1px),linear-gradient(90deg,#35e58b0b 1px,transparent 1px);background-size:42px 42px}.node{position:absolute;background:#111a15;border:1px solid #31503e;padding:13px;border-radius:13px;font-size:12px;box-shadow:0 15px 35px #0008}.main{left:50%;top:50%;transform:translate(-50%,-50%);border-color:var(--g);font-weight:900}.n1{left:8%;top:15%}.n2{right:7%;top:20%}.n3{left:9%;bottom:15%}.n4{right:8%;bottom:14%}section{padding:70px 0}.head{max-width:700px;margin-bottom:30px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--p);border:1px solid var(--line);border-radius:17px;padding:22px}.card h3{margin:8px 0}.icon{color:var(--g);font-weight:900;font-size:22px}.search{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px;background:var(--p);padding:18px;border:1px solid var(--line);border-radius:18px}input,select{width:100%;background:#090e0c;color:#fff;border:1px solid #293a31;border-radius:9px;padding:13px;outline:0}input:focus,select:focus{border-color:var(--g)}.results{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.supplier{background:#0d1310;border:1px solid var(--line);border-radius:15px;padding:20px}.supplier small{color:#708078}.pill{display:inline-block;padding:4px 8px;border-radius:99px;background:#0d291a;color:#8cf0b5;font-size:11px;margin:3px}.modal{display:none;position:fixed;inset:0;background:#000b;z-index:40;place-items:center;padding:20px}.modal.open{display:grid}.box{width:min(540px,100%);background:#101614;border:1px solid var(--line);border-radius:18px;padding:25px}.close{float:right;background:none;border:0;color:#fff;font-size:23px;cursor:pointer}.form{display:grid;gap:10px}.tabs{display:flex;gap:8px;margin:10px 0 18px}.tabs .btn{flex:1}.dashboard{display:grid;grid-template-columns:1fr 1fr;gap:15px}.empty{text-align:center;padding:25px;border:1px dashed #2a3b32;border-radius:14px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:40px 0}@media(max-width:850px){nav{display:none}.hero{grid-template-columns:1fr}.grid,.results{grid-template-columns:1fr 1fr}.search{grid-template-columns:1fr 1fr}.search .btn{grid-column:1/-1}.dashboard{grid-template-columns:1fr}}@media(max-width:540px){.grid,.results,.search{grid-template-columns:1fr}}
+
+.menu-btn{border:1px solid var(--line);background:var(--p);color:var(--txt);border-radius:12px;padding:11px 13px;font-weight:800;cursor:pointer}.menu-btn span{font-size:13px}.menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.58);z-index:9998;opacity:0;pointer-events:none;transition:.25s}.menu-overlay.open{opacity:1;pointer-events:auto}.side-menu{position:fixed;z-index:9999;right:0;top:0;height:100%;width:min(360px,88vw);background:var(--p2);border-left:1px solid var(--line);transform:translateX(100%);transition:.3s ease;box-shadow:-20px 0 60px rgba(0,0,0,.35);overflow:auto}.side-menu.open{transform:translateX(0)}.menu-head{display:flex;align-items:center;justify-content:space-between;padding:22px 20px;border-bottom:1px solid var(--line)}.menu-head h3{margin:0}.menu-close{border:0;background:transparent;color:var(--txt);font-size:28px;cursor:pointer}.menu-user{margin:16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--p)}.menu-user small{color:var(--muted)}.menu-list{padding:4px 12px 24px}.menu-item{width:100%;display:flex;align-items:center;gap:13px;padding:14px 12px;border:0;border-radius:12px;background:transparent;color:var(--txt);font-size:15px;text-align:left;cursor:pointer}.menu-item:hover{background:#17211c}.menu-item .mi{width:30px;text-align:center;font-size:19px}.menu-section{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.12em;padding:15px 12px 7px}.menu-note{margin:4px 12px 14px;padding:11px 12px;border-radius:12px;background:#0d1712;border:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.45}@media(max-width:720px){header nav{display:none}.menu-btn span{display:none}}
+</style>  <style>
+
+/* SUPPLY COMPANY V2 - MOBILE ANIMATIONS */
+.sc-animate {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .75s ease, transform .9s cubic-bezier(.22,1,.36,1);
+  will-change: opacity, transform;
+}
+.sc-animate.sc-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.sc-fall-button {
+  opacity: 0;
+  transform: translateY(-55px) rotate(-3deg);
+  transition: opacity .45s ease, transform .85s cubic-bezier(.175,.885,.32,1.275);
+}
+.sc-fall-button.sc-visible {
+  opacity: 1;
+  transform: translateY(0) rotate(0);
+}
+@media (max-width:768px) {
+  .sc-animate { transform: translateY(28px); }
+  .sc-fall-button { transform: translateY(-38px) rotate(-2deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sc-animate,.sc-fall-button { opacity:1!important; transform:none!important; transition:none!important; }
+}
+
+</style>
+<style id="supply-startup-animation">
+#sc-startup{position:fixed;inset:0;z-index:99999;background:#070a09;display:grid;place-items:center;overflow:hidden;opacity:1;visibility:visible;transition:opacity .75s ease,visibility .75s ease}
+#sc-startup.sc-startup-hide{opacity:0;visibility:hidden;pointer-events:none}
+#sc-startup .sc-startup-inner{text-align:center;transform:translateY(18px) scale(.96);opacity:0;animation:scStartupIn 1s cubic-bezier(.22,1,.36,1) .15s forwards}
+#sc-startup .sc-startup-mark{font-size:clamp(44px,12vw,82px);font-weight:950;letter-spacing:-4px;color:#f4f8f5}
+#sc-startup .sc-startup-mark span{color:#35e58b}
+#sc-startup .sc-startup-slogan{margin-top:12px;color:#9aa8a1;font-size:clamp(13px,3.4vw,17px);letter-spacing:.4px;opacity:0;transform:translateY(8px);animation:scStartupSlogan .8s ease .65s forwards}
+#sc-startup .sc-startup-line{height:2px;width:min(180px,45vw);margin:18px auto 0;background:#203028;overflow:hidden;border-radius:99px}
+#sc-startup .sc-startup-line:after{content:"";display:block;width:45%;height:100%;background:#35e58b;animation:scStartupLine 1.25s ease-in-out .35s infinite alternate}
+@keyframes scStartupIn{to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes scStartupLine{from{transform:translateX(-100%)}to{transform:translateX(225%)}}
+@media(prefers-reduced-motion:reduce){#sc-startup .sc-startup-inner{animation:none;opacity:1;transform:none}#sc-startup .sc-startup-slogan{animation:none;opacity:1;transform:none}#sc-startup .sc-startup-line:after{animation:none;transform:translateX(60%)}}
+</style>
+</head><body>
+<div id="sc-startup" aria-label="Supply Company"><div class="sc-startup-inner"><div class="sc-startup-mark"><span>SC</span> SUPPLY</div><div class="sc-startup-slogan">Onde negócios encontram crescimento.</div><div class="sc-startup-line"></div></div></div>
+<header class="sc-animate"><div class="wrap nav"><a class="brand" href="#"><b>SC</b> Supply Company</a><nav class="sc-animate"><a href="#buscar">Buscar</a><a href="#como">Como funciona</a><a href="#painel">Meu painel</a><a href="#planos">Planos</a></nav><div style="display:flex;gap:8px;align-items:center"><button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menu">☰ <span>Menu</span></button><button class="btn green" onclick="modal('login')" class="sc-fall-button">Entrar</button></div></div></header>
+<main class="sc-animate" ><section class="hero wrap" class="sc-animate" ><div><div class="tag">Marketplace B2B inteligente</div><h1>Conecte sua empresa aos <span>fornecedores certos.</span></h1><p>Cadastre-se, pesquise fornecedores e encontre novos parceiros comerciais em poucos passos.</p><div class="actions"><a class="btn green" href="#buscar">Pesquisar fornecedores</a><button class="btn dark" onclick="modal('register')" class="sc-fall-button">Criar conta</button></div></div><div class="visual"><div class="node main">SUPPLY COMPANY</div><div class="node n1">📦 Embalagens</div><div class="node n2">🏭 Indústria</div><div class="node n3">🚚 Logística</div><div class="node n4">💻 Tecnologia</div></div></section>
+<section id="como" class="sc-animate" ><div class="wrap"><div class="head"><div class="tag">Como funciona</div><h2>Da necessidade à conexão.</h2></div><div class="grid"><div class="card"><div class="icon">01</div><h3>Crie sua conta</h3><p>Escolha se sua empresa procura fornecedores ou oferece produtos e serviços.</p></div><div class="card"><div class="icon">02</div><h3>Pesquise</h3><p>Use produto, categoria e região para encontrar fornecedores compatíveis.</p></div><div class="card"><div class="icon">03</div><h3>Conecte</h3><p>Veja os dados públicos do fornecedor e manifeste interesse.</p></div></div></div></section>
+<section id="buscar" class="sc-animate" ><div class="wrap"><div class="head"><div class="tag">Pesquisa</div><h2>Encontre fornecedores.</h2><p>O banco abaixo é local para esta demonstração. Em produção, ele será substituído por PostgreSQL/Supabase.</p></div><div class="search"><input id="q" placeholder="Ex.: embalagens, software, café"><select id="cat"><option value="">Todas as categorias</option><option>Alimentação</option><option>Construção</option><option>Tecnologia</option><option>Indústria</option><option>Logística</option><option>Embalagens</option></select><select id="reg"><option value="">Todas as regiões</option><option>São Paulo</option><option>Rio de Janeiro</option><option>Minas Gerais</option><option>Paraná</option><option>Brasil</option></select><button class="btn green" onclick="search()" class="sc-fall-button">Pesquisar</button></div><div id="results" class="results"></div></div></section>
+<section id="painel" class="sc-animate" ><div class="wrap"><div class="head"><div class="tag">Conta</div><h2>Seu painel.</h2><p>Veja seu perfil e o tipo de conta atualmente conectado.</p></div><div id="dash" class="dashboard"></div></div></section></main><footer class="sc-animate" ><div class="wrap"><b>Supply Company</b><p>Conectando empresas aos fornecedores certos.</p></div></footer>
+<div id="menuOverlay" class="menu-overlay" onclick="toggleMenu(false)"></div><aside id="sideMenu" class="side-menu" aria-label="Menu principal"><div class="menu-head"><h3>Menu Supply Company</h3><button class="menu-close" onclick="toggleMenu(false)" aria-label="Fechar">×</button></div><div id="menuUser" class="menu-user"></div><div class="menu-list"><div class="menu-section">Conta</div><button class="menu-item" onclick="menuGo('painel');toggleMenu(false)"><span class="mi">📊</span><span>Resumo da conta</span></button><button class="menu-item" onclick="menuGo('perfil');toggleMenu(false)"><span class="mi">👤</span><span>Meu perfil</span></button><button class="menu-item" onclick="menuGo('compras');toggleMenu(false)"><span class="mi">🛒</span><span>Minhas compras</span></button><button class="menu-item" onclick="menuGo('vendas');toggleMenu(false)"><span class="mi">📦</span><span>Minhas vendas</span></button><div class="menu-section">Negociações</div><button class="menu-item" onclick="menuGo('painel');toggleMenu(false)"><span class="mi">💬</span><span>Chats e negociações</span></button><button class="menu-item" onclick="menuGo('pagamentos');toggleMenu(false)"><span class="mi">💰</span><span>Pagamentos</span></button><div class="menu-section">Plataforma</div><button class="menu-item" onclick="menuGo('buscar');toggleMenu(false)"><span class="mi">🔎</span><span>Pesquisar fornecedores</span></button><button class="menu-item" onclick="menuGo('planos');toggleMenu(false)"><span class="mi">⭐</span><span>Planos</span></button><button class="menu-item" onclick="menuGo('como');toggleMenu(false)"><span class="mi">❓</span><span>Como funciona</span></button><div id="menuAdmin"></div><div class="menu-note">Acesso a compras, vendas, perfil e pagamentos depende do tipo de conta. A administração possui acesso adicional para mediação.</div></div></aside><div id="modal" class="modal"><div class="box"><button class="close" onclick="closeModal()" class="sc-fall-button">×</button><div class="tabs"><button class="btn dark" onclick="modal('login')" class="sc-fall-button">Entrar</button><button class="btn dark" onclick="modal('register')" class="sc-fall-button">Cadastrar</button></div><div id="content"></div></div></div>
+<script>
+const U='supply_users_v2',C='supply_current_v2';
+const base=[{name:'PackPrime Embalagens',category:'Embalagens',region:'São Paulo',desc:'Embalagens para varejo e operações B2B.',tags:['Caixas','Sacolas','Personalizados']},{name:'TechNova Solutions',category:'Tecnologia',region:'São Paulo',desc:'Software e infraestrutura para empresas.',tags:['Software','Cloud','Suporte']},{name:'SulLog Transportes',category:'Logística',region:'Paraná',desc:'Transporte e distribuição empresarial.',tags:['Frete','Distribuição','B2B']},{name:'Alimenta Brasil',category:'Alimentação',region:'Minas Gerais',desc:'Distribuição de alimentos e insumos.',tags:['Alimentos','Atacado']}];
+const users=()=>JSON.parse(localStorage.getItem(U)||'[]');const save=x=>localStorage.setItem(U,JSON.stringify(x));
+function modal(t){document.getElementById('modal').classList.add('open');document.getElementById('content').innerHTML=t==='login'?`<h2>Entrar</h2><p>Acesse seu painel.</p><form class="form" onsubmit="login(event)"><input id="le" type="email" placeholder="E-mail" required><input id="lp" type="password" placeholder="Senha" required><button class="btn green" class="sc-fall-button">Entrar</button></form>`:`<h2>Criar conta</h2><p>Cadastre sua empresa na plataforma.</p><form class="form" onsubmit="register(event)"><input id="rn" placeholder="Nome da empresa" required><input id="re" type="email" placeholder="E-mail" required><input id="rp" type="password" minlength="6" placeholder="Senha (mín. 6 caracteres)" required><select id="rt"><option>Empresa compradora</option><option>Fornecedor</option></select><input id="rc" placeholder="Categoria / segmento" required><input id="rr" placeholder="Região" required><button class="btn green" class="sc-fall-button">Criar conta</button></form>`}function closeModal(){document.getElementById('modal').classList.remove('open')}
+function register(e){e.preventDefault();let a=users(),email=rn.parentNode?re.value:'';if(a.some(x=>x.email===email))return alert('E-mail já cadastrado.');a.push({name:rn.value,email,pass:rp.value,type:rt.value,category:rc.value,region:rr.value,plan:null,verified:false,photoApproved:false,ad:null});save(a);localStorage.setItem(C,email);closeModal();render();search();if(rt.value==='Fornecedor'){abrirPlanos()}else{alert('Conta criada com sucesso!')}}
+function login(e){e.preventDefault();let u=users().find(x=>x.email===le.value&&x.pass===lp.value);if(!u)return alert('E-mail ou senha incorretos.');localStorage.setItem(C,u.email);closeModal();render();alert('Login realizado!')}
+function logout(){localStorage.removeItem(C);render()}
+function all(){return base.concat(users().filter(x=>x.type==='Fornecedor').map(x=>({name:x.name,category:x.category,region:x.region,desc:'Fornecedor cadastrado na Supply Company.',tags:['Novo parceiro']})))}
+function search(){let q=document.getElementById('q').value.toLowerCase(),c=document.getElementById('cat').value,r=document.getElementById('reg').value,a=all().filter(x=>(!q||JSON.stringify(x).toLowerCase().includes(q))&&(!c||x.category===c)&&(!r||x.region===r));document.getElementById('results').innerHTML=a.length?a.map(x=>`<article class="supplier" class="sc-animate" ><small>FORNECEDOR</small><h3>${x.name}</h3><p>${x.desc}</p><span class="pill">${x.category}</span><span class="pill">📍 ${x.region}</span><div>${x.tags.map(t=>`<span class="pill">${t}</span>`).join('')}</div><button class="btn dark" style="margin-top:14px" onclick="interest('${x.name.replaceAll("'","\\'")}')" class="sc-fall-button">Comprar / iniciar negociação</button></article>`).join(''):`<div class="empty">Nenhum fornecedor encontrado. Tente outro filtro.</div>`}
+function chatData(){return JSON.parse(localStorage.getItem('supply_chats_v2')||'[]')}
+function saveChats(x){localStorage.setItem('supply_chats_v2',JSON.stringify(x))}
+function currentUser(){let e=localStorage.getItem(C);return users().find(x=>x.email===e)}
+function esc(s){return String(s).replace(/[&<>\"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[m]))}
+function blockedMessage(t){return /(https?:\/\/|www\.|@|whatsapp|telegram|instagram|facebook|discord|telefone|celular|endereço|rua|avenida|av\.?\s|nº|numero|número|cep|zip code|pix|[+]?55\s?\d{2}\s?9?\d{4}[- ]?\d{4})/i.test(t)}
+function interest(n){let u=currentUser();if(!u)return modal('login');if(u.type!=='Empresa compradora')return alert('Apenas empresas compradoras podem iniciar uma compra.');let chats=chatData(),chat=chats.find(x=>x.buyer===u.email&&x.supplier===n&&x.status!=='concluido');if(!chat){chat={id:'SC-'+Date.now(),buyer:u.email,buyerName:u.name,supplier:n,status:'aguardando_negociacao',paymentStatus:'aguardando_pagamento',messages:[{from:'SUPPLY COMPANY',role:'mediador',text:'Chat aberto. A Supply Company acompanha esta negociação. Não envie telefone, redes sociais, e-mails, endereços ou outras formas de contato externo.'}],createdAt:new Date().toISOString()};chats.push(chat);saveChats(chats)}abrirChat(chat.id)}
+function abrirChat(id){let chat=chatData().find(x=>x.id===id);if(!chat)return;document.getElementById('chatModal').style.display='flex';renderChat(chat)}
+function renderChat(chat){let box=document.getElementById('chatMessages');box.innerHTML=chat.messages.map(m=>`<div class="chat-msg ${m.role==='mediador'?'mediador':m.from===chat.buyerName?'comprador':'fornecedor'}"><small>${esc(m.from)}${m.role==='mediador'?' • MEDIADOR':''}</small><div>${esc(m.text)}</div></div>`).join('');box.scrollTop=box.scrollHeight;document.getElementById('chatTitle').textContent='Negociação • '+chat.supplier;document.getElementById('chatStatus').textContent=chat.paymentStatus==='liberado'?'Pagamento liberado ao fornecedor':chat.paymentStatus==='retido'?'Pagamento retido pela Supply Company':'Pagamento aguardando confirmação'}
+function enviarChat(e){e.preventDefault();let id=document.getElementById('chatId').value,t=document.getElementById('chatInput').value.trim(),u=currentUser();if(!t||!u)return;if(blockedMessage(t)){alert('Mensagem bloqueada. Não é permitido compartilhar telefone, e-mail, redes sociais, links, endereços, CEP ou formas de contato externo.');return}let chats=chatData(),i=chats.findIndex(x=>x.id===id);if(i<0)return;chats[i].messages.push({from:u.name,role:u.type==='Fornecedor'?'fornecedor':'comprador',text:t,at:new Date().toISOString()});chats[i].status='em_negociacao';saveChats(chats);document.getElementById('chatInput').value='';renderChat(chats[i])}
+function fecharChat(){document.getElementById('chatModal').style.display='none'}
+function iniciarPagamento(){let id=document.getElementById('chatId').value,chats=chatData(),i=chats.findIndex(x=>x.id===id);if(i<0)return;chats[i].paymentStatus='retido';chats[i].messages.push({from:'SUPPLY COMPANY',role:'mediador',text:'Pagamento recebido pela plataforma e retido até a confirmação de recebimento do produto pelo comprador.'});saveChats(chats);renderChat(chats[i])}
+function confirmarRecebimento(){let id=document.getElementById('chatId').value,chats=chatData(),i=chats.findIndex(x=>x.id===id);if(i<0)return;chats[i].paymentStatus='liberado';chats[i].status='concluido';chats[i].messages.push({from:'SUPPLY COMPANY',role:'mediador',text:'Recebimento confirmado. O valor está liberado para o fornecedor.'});saveChats(chats);renderChat(chats[i])}
+function abrirMediacao(){let chats=chatData();document.getElementById('mediacaoModal').style.display='flex';document.getElementById('mediacaoLista').innerHTML=chats.length?chats.map(c=>`<div class="card" style="margin:10px 0"><b>${esc(c.id)}</b><p>Comprador: ${esc(c.buyerName)}<br>Fornecedor: ${esc(c.supplier)}<br>Status: ${esc(c.status)}<br>Pagamento: ${esc(c.paymentStatus)}</p><button class="btn green" onclick="abrirChat('${c.id}')">Ver chat</button></div>`).join(''):'<div class="empty">Nenhuma negociação registrada.</div>'}
+function fecharMediacao(){document.getElementById('mediacaoModal').style.display='none'}
+function toggleMenu(force){let m=document.getElementById('sideMenu'),o=document.getElementById('menuOverlay'),open=force===undefined?!m.classList.contains('open'):force;m.classList.toggle('open',open);o.classList.toggle('open',open);if(open)renderMenu()}function menuGo(id){let e=localStorage.getItem(C);if(['painel','perfil','compras','vendas','pagamentos'].includes(id)&&!e){toggleMenu(false);modal('login');return}let el=document.getElementById(id);if(el){el.scrollIntoView({behavior:'smooth',block:'start'})}else{let d=document.getElementById('dash');if(d){d.scrollIntoView({behavior:'smooth'});setTimeout(()=>mostrarSecaoMenu(id),350)}}}function renderMenu(){let e=localStorage.getItem(C),u=users().find(x=>x.email===e),box=document.getElementById('menuUser');box.innerHTML=u?`<b>${esc(u.name)}</b><br><small>${esc(u.type)} · ${esc(u.email)}</small>`:`<b>Visitante</b><br><small>Entre ou crie uma conta para acessar compras, vendas e seu perfil.</small>`;document.getElementById('menuAdmin').innerHTML=u&&u.type==='Administrador'?`<div class="menu-section">Administração</div><button class="menu-item" onclick="abrirMediacao();toggleMenu(false)"><span class="mi">🛡️</span><span>Central de mediação</span></button>`:''}function mostrarSecaoMenu(id){let d=document.getElementById('dash');if(!d)return;let e=localStorage.getItem(C),u=users().find(x=>x.email===e);if(!u)return;let chats=chatData().filter(c=>c.buyer===u.email||c.supplier===u.name);let titulo={perfil:'Meu perfil',compras:'Minhas compras',vendas:'Minhas vendas',pagamentos:'Pagamentos'}[id]||'Resumo da conta';let html='';if(id==='perfil')html=`<div class="card"><div class="tag">Perfil</div><h3>${esc(u.name)}</h3><p>${esc(u.email)}<br>${esc(u.category)} · ${esc(u.region)}<br>Tipo: ${esc(u.type)}${u.plan?' · Plano: '+esc(u.plan):''}</p><button class="btn dark" onclick="logout()">Sair da conta</button></div>`;else if(id==='compras')html=`<div class="card"><div class="tag">Compras</div><h3>Minhas compras</h3><p>${u.type==='Empresa compradora'?'Aqui aparecerão suas compras e negociações com fornecedores.':'Sua conta não está cadastrada como empresa compradora.'}</p>${chats.filter(c=>c.buyer===u.email).map(c=>`<button class="menu-item" onclick="abrirChat('${c.id}')">🛒 ${esc(c.supplier)} — ${esc(c.status)}</button>`).join('')}</div>`;else if(id==='vendas')html=`<div class="card"><div class="tag">Vendas</div><h3>Minhas vendas</h3><p>${u.type==='Fornecedor'?'Aqui aparecerão seus pedidos, vendas e negociações.':'Sua conta não está cadastrada como fornecedor.'}</p>${chats.filter(c=>c.supplier===u.name).map(c=>`<button class="menu-item" onclick="abrirChat('${c.id}')">📦 ${esc(c.buyerName)} — ${esc(c.status)}</button>`).join('')}</div>`;else if(id==='pagamentos')html=`<div class="card"><div class="tag">Pagamentos</div><h3>Status financeiro</h3><p>Os valores das negociações ficam retidos pela Supply Company até a confirmação do processo.</p>${chats.map(c=>`<div style="padding:10px 0;border-bottom:1px solid #26362f"><b>${esc(c.supplier)}</b><br><small>${esc(c.paymentStatus)}</small></div>`).join('')||'<p>Nenhum pagamento relacionado.</p>'}</div>`;d.innerHTML=`<div class="head"><div class="tag">Menu</div><h2>${titulo}</h2><p>Área da sua conta na Supply Company.</p></div>${html}`}
+function render(){let d=document.getElementById('dash'),e=localStorage.getItem(C),u=users().find(x=>x.email===e);if(!u){d.innerHTML='<div class="empty">Você não está conectado. <button class="btn green" onclick="modal(\'login\')">Entrar</button></div>';return}let chats=chatData().filter(c=>c.buyer===u.email||c.supplier===u.name);let chatHtml=chats.length?`<div class="card"><h3>Negociações</h3>${chats.map(c=>`<div style="padding:10px 0;border-bottom:1px solid #26362f"><b>${esc(c.supplier)}</b><p style="margin:4px 0;color:#aebbb5">${esc(c.status)} • ${esc(c.paymentStatus)}</p><button class="btn green" onclick="abrirChat('${c.id}')">Abrir chat</button></div>`).join('')}</div>`:'<div class="card"><h3>Negociações</h3><p>Nenhuma negociação ativa.</p></div>';let admin=u.type==='Administrador'?'<div class="card"><h3>Mediação</h3><p>Acesse as conversas para acompanhar negociações e pagamentos.</p><button class="btn green" onclick="abrirMediacao()">Abrir central de mediação</button></div>':'';d.innerHTML=`<div class="card"><div class="tag">${esc(u.type)}</div><h3>${esc(u.name)}</h3><p>${esc(u.email)}<br>${esc(u.category)} · ${esc(u.region)}</p><button class="btn dark" onclick="logout()">Sair</button></div>${chatHtml}${admin}`}
+render();search();
+</script>  <script>
+
+(function(){
+  function show(el){
+    el.classList.add('sc-visible');
+    // Keeps the element visibly present for at least 2 seconds after reveal.
+    el.dataset.revealedAt = Date.now();
+  }
+
+  function setup(){
+    // Animate existing sections/content without requiring the original HTML to have classes.
+    var targets = document.querySelectorAll(
+      'section, header, main, article, footer, .hero, .card, .product, .feature, .container'
+    );
+    targets.forEach(function(el,i){
+      if(!el.classList.contains('sc-animate')) el.classList.add('sc-animate');
+      el.style.transitionDelay = Math.min(i*45,240) + 'ms';
+    });
+
+    // Buttons and common CTA links get the falling animation.
+    var buttons = document.querySelectorAll('button, .btn, .button, a[href]');
+    buttons.forEach(function(el){
+      if(!el.classList.contains('sc-fall-button')) el.classList.add('sc-fall-button');
+    });
+
+    var all = document.querySelectorAll('.sc-animate,.sc-fall-button');
+
+    if(!('IntersectionObserver' in window)){
+      all.forEach(show);
+      return;
+    }
+
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          show(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+
+    all.forEach(function(el){ observer.observe(el); });
+  }
+
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', setup);
+  } else {
+    setup();
+  }
+})();
+
+</script>
+<script id="supply-startup-script">
+(function(){
+  var splash=document.getElementById('sc-startup');
+  if(!splash)return;
+  var started=Date.now();
+  var minTime=2200;
+  function hide(){
+    var wait=Math.max(0,minTime-(Date.now()-started));
+    setTimeout(function(){splash.classList.add('sc-startup-hide');setTimeout(function(){splash.remove()},800)},wait);
+  }
+  if(document.readyState==='complete') hide();
+  else window.addEventListener('load',hide,{once:true});
+})();
+</script>
+<div id="planosFornecedor" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:999;align-items:center;justify-content:center;padding:20px;overflow:auto"><div class="planos-box"><button class="planos-close" onclick="fecharPlanos()">×</button><div class="tag">Seu primeiro anúncio</div><h2>Faça seu anúncio</h2><p>Escolha como seu produto será divulgado na Supply Company.</p><div id="cardsPlanos"></div></div></div>
+<style>
+.planos-box{position:relative;background:#101614;border:1px solid #26362f;border-radius:22px;padding:26px;max-width:560px;width:100%;color:white;box-shadow:0 25px 80px rgba(0,0,0,.45);overflow:hidden}
+.planos-box h2{margin:8px 0 6px;font-size:30px}.planos-box>p{color:#aebbb5;margin:0 0 18px}.planos-close{position:absolute;right:14px;top:12px;border:0;background:transparent;color:#b7c3be;font-size:30px;cursor:pointer}.plano{background:#0d1512;border:1px solid #2a3b34;padding:18px;border-radius:16px;margin:12px 0;opacity:0;transform:translateY(-90px);animation:planoCair .7s cubic-bezier(.2,.8,.2,1) forwards;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}.plano:hover{transform:translateY(-2px)!important;border-color:#35e58b;background:#122019}.plano h3{margin:0 0 6px;font-size:19px}.plano p{margin:0 0 10px;color:#aebbb5;font-size:14px;line-height:1.45}.plano .mini{font-size:12px;color:#35e58b;font-weight:700;text-transform:uppercase;letter-spacing:.08em}.plano:nth-child(2){animation-delay:.12s}.plano:nth-child(3){animation-delay:.24s}.plano:nth-child(4){animation-delay:.36s}@keyframes planoCair{to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){.planos-box{padding:22px 16px}.planos-box h2{font-size:25px}.plano{padding:15px}}
+</style>
+<script>
+function abrirPlanos(){
+  const e=localStorage.getItem(C); const u=users().find(x=>x.email===e);
+  if(!u||u.type!=='Fornecedor') return;
+  const m=document.getElementById('planosFornecedor');
+  const planos=[
+    {n:'🥉 Bronze',sub:'Grátis',d:'Seu produto será publicado com menor visibilidade e sem destaque.',f:'Publicação básica • menor prioridade nas pesquisas'},
+    {n:'🥈 Prata',sub:'Mais visibilidade',d:'Seu produto ganha mais exposição e melhor posicionamento nas pesquisas.',f:'Maior prioridade • mais visibilidade'},
+    {n:'🥇 Ouro',sub:'Destaque Premium',d:'Seu produto recebe alta prioridade e maior destaque dentro da plataforma.',f:'Alta prioridade • destaque premium'},
+    {n:'💎 Platina',sub:'Fotos + análise',d:'Inclui fotos do produto e recursos premium, sempre sujeitos à análise da Supply Company.',f:'Fotos • análise de conteúdo • máxima exposição'}
+  ];
+  document.getElementById('cardsPlanos').innerHTML=planos.map((p,i)=>`<div class="plano" onclick="selecionarPlano('${p.n.replace(/^[^ ]+ /,'')}')"><div class="mini">Plano ${i+1}</div><h3>${p.n} <span style="font-size:13px;color:#35e58b">${p.sub}</span></h3><p>${p.d}</p><strong style="font-size:13px">${p.f}</strong></div>`).join('');
+  m.style.display='flex';
+}
+function fecharPlanos(){document.getElementById('planosFornecedor').style.display='none'}
+function selecionarPlano(plano){
+  const e=localStorage.getItem(C),a=users(),i=a.findIndex(x=>x.email===e); if(i<0)return;
+  a[i].plan=plano;a[i].ad=a[i].ad||{status:'rascunho',productName:'',description:'',howMade:'',photos:[]};save(a);fecharPlanos();render();
+  alert('Plano '+plano+' escolhido. Agora você pode preparar seu anúncio.');
+}
+</script>
+<div id="chatModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:1000;align-items:center;justify-content:center;padding:12px">
+<div class="chat-box"><button class="chat-close" onclick="fecharChat()">×</button><div class="tag">Chat mediado</div><h2 id="chatTitle">Negociação</h2><p id="chatStatus" class="chat-status"></p><div id="chatMessages" class="chat-messages"></div><form class="chat-form" onsubmit="enviarChat(event)"><input type="hidden" id="chatId"><input id="chatInput" autocomplete="off" placeholder="Digite sua mensagem..." maxlength="500" required><button class="btn green">Enviar</button></form><div class="chat-actions"><button class="btn dark" onclick="iniciarPagamento()">💰 Registrar pagamento retido</button><button class="btn green" onclick="confirmarRecebimento()">✅ Confirmar recebimento</button></div><small class="chat-warning">🛡️ A Supply Company pode visualizar e mediar esta conversa. Contatos externos e endereços são bloqueados.</small></div></div>
+<div id="mediacaoModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:1001;align-items:center;justify-content:center;padding:12px"><div class="chat-box"><button class="chat-close" onclick="fecharMediacao()">×</button><div class="tag">Administração</div><h2>Central de mediação</h2><p>Visualize as negociações e o status dos pagamentos.</p><div id="mediacaoLista"></div></div></div>
+<style>
+.chat-box{position:relative;background:#101614;border:1px solid #26362f;border-radius:22px;padding:22px;max-width:650px;width:100%;color:#fff;box-shadow:0 25px 80px rgba(0,0,0,.5);max-height:92vh;display:flex;flex-direction:column}.chat-box h2{margin:7px 0}.chat-close{position:absolute;right:14px;top:10px;background:none;border:0;color:#fff;font-size:30px}.chat-status{color:#35e58b;margin:0 0 10px}.chat-messages{height:320px;overflow:auto;background:#0a0f0d;border:1px solid #26362f;border-radius:15px;padding:12px}.chat-msg{padding:9px 11px;border-radius:12px;margin:7px 0;max-width:88%;background:#17221d}.chat-msg.comprador{margin-left:auto}.chat-msg.mediador{margin:10px auto;text-align:center;background:#172c21;border:1px solid #35e58b55;max-width:96%}.chat-msg small{display:block;color:#8fa39a;font-size:11px;margin-bottom:3px}.chat-form{display:flex;gap:8px;margin-top:10px}.chat-form input{flex:1;background:#0b110e;color:#fff;border:1px solid #2a3b34;border-radius:10px;padding:12px}.chat-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chat-actions .btn{flex:1}.chat-warning{display:block;color:#aebbb5;margin-top:12px;line-height:1.4}@media(max-width:520px){.chat-box{padding:16px;border-radius:16px}.chat-messages{height:280px}.chat-form{flex-direction:column}.chat-actions{flex-direction:column}}
+</style>
+<script>function abrirChat(id){document.getElementById('chatId').value=id;let chat=chatData().find(x=>x.id===id);if(!chat)return;document.getElementById('chatModal').style.display='flex';renderChat(chat)}</script>
+</body></html>
